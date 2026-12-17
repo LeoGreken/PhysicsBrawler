@@ -33,9 +33,3 @@ Take the fight to the streets in **City Brawl** with 10 distinct fighters, proce
 | Emote Wheel | Hold `B` | `D-Pad Up` |
 | Scoreboard / Pause | `Tab` / `Esc` | `Select` / `Start` |
 
-## Publishing Updates (Developers)
-
-1. Open **`Tools > City Brawl > Update Publisher`** in the Unity Editor.
-2. Set your **Client Manifest URL** (e.g. `https://github.com/<USER>/<REPO>/releases/latest/download/version.json`).
-3. Click **`Build Windows x64 + Package Update`** to generate `Builds/Updates/PhysicsBrawler_bXXX.zip` and `version.json`.
-4. Upload both files to your GitHub Release—players' games will automatically detect and install the update on launch.
